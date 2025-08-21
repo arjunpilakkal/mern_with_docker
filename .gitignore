@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Logs
+logs
+*.log
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# Build files
+frontend/build
+backend/node_modules
+frontend/node_modules
+
+# OS
+.DS_Store
+
