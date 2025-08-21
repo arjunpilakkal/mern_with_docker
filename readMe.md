@@ -25,9 +25,8 @@ It uses **Docker Compose** to orchestrate multiple services together.
 ├── docker-compose.yml      # Defines and runs all services together
 └── README.md               # Project documentation (this file)
 
-
 ---
-
+````
 ## 📦 Services
 
 - **Frontend (React)** → [http://localhost:3000](http://localhost:3000)  
