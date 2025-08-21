@@ -9,8 +9,7 @@ It uses **Docker Compose** to orchestrate multiple services together.
 
 ## 📂 Project Structure
 
-```
-
+```text
 .
 ├── backend/                # Express + Node.js backend
 │   ├── server.js           # Entry point for backend API
@@ -26,7 +25,6 @@ It uses **Docker Compose** to orchestrate multiple services together.
 ├── docker-compose.yml      # Defines and runs all services together
 └── README.md               # Project documentation (this file)
 
-````
 
 ---
 
